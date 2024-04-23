@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node --trace-deprecation index.js"
+    "start": "node init && node --trace-deprecation index.js"
   },
   "keywords": [],
   "author": "",

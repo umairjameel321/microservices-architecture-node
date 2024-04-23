@@ -7,9 +7,9 @@
     "install:products": "cd products && npm install",
     "install:users": "cd users && npm install",
     "install:all": "npm run install:products && npm run install:users",
-    "start:products": "cd products && npm run start",
-    "start:users": "cd users && npm run start",
-    "start:all": "npm-run-all --parallel start:products start:users"
+    "start:products": "node init && cd products && npm run start",
+    "start:users": "node init && cd users && npm run start",
+    "start:all": "node init && npm-run-all --parallel start:products start:users"
   },
   "keywords": [],
   "author": "",
